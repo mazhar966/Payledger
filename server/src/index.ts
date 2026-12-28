@@ -9,6 +9,6 @@ dotenv.config({ path: path.resolve(__dirname, '../../.env') });
 const port = Number(process.env.PORT ?? 4000);
 const app = createApp();
 
-app.listen(port, () => {
+app.listen(port, '127.0.0.1', () => {
   console.log(`PayLedger API running on http://localhost:${port}`);
 });
